@@ -46,6 +46,7 @@
   },
   "homepage": "https://github.com/SolidOS/meeting-pane/",
   "devDependencies": {
+    "@babel/core": "^7.29.20",
     "@babel/preset-env": "^7.28.6",
     "babel-loader": "^10.0.0",
     "babel-plugin-inline-import": "^3.0.0",
